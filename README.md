@@ -79,3 +79,8 @@ Although the project covers its main functionalities, several improvements could
 ## 8. Team Contribution
 
 All team members participated in the  modeling of the project. The UML diagrams were distributed among team members to ensure collaborative work and contribution to the final result.
+TAYEB NADINE -> sequence diagram 
+DIF FATMA ZOHRA -> class diagram
+MOUSTFAOUI MALAK -> use case 
+BOUKHEMIS MANAL -> activity diagram
+
